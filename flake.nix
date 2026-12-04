@@ -44,7 +44,7 @@
             pname = "hbt";
             inherit (finalAttrs) version src;
             fetcherVersion = 4;
-            hash = "sha256-TbpK2jUbR4GhgC5y/ZkY4OVNi74WK9x2EihkXsJS7vo=";
+            hash = "sha256-g1Q8ipz3PI02AsJntyy0E9geQ3KYRbriuuvyfSkYh94=";
           };
 
           installPhase = ''
