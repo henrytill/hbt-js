@@ -14,13 +14,13 @@
 		"test:browser": "node scripts/test-browser.mjs"
 	},
 	"devDependencies": {
-		"@dprint/json": "^0.24.0",
-		"@dprint/markdown": "^0.24.0",
-		"@dprint/typescript": "^0.96.1",
-		"@tsconfig/node24": "^24.0.5",
-		"@tsconfig/strictest": "^2.0.8",
-		"@types/node": "^24.13.6",
-		"dprint": "^0.57.4",
+		"@dprint/json": "^0.26.0",
+		"@dprint/markdown": "^0.29.0",
+		"@dprint/typescript": "^0.101.0",
+		"@tsconfig/node24": "^24.0.6",
+		"@tsconfig/strictest": "^2.0.9",
+		"@types/node": "^24.19.2",
+		"dprint": "^0.65.0",
 		"esbuild": "^0.28.2",
 		"typescript": "^7.0.2"
 	}
